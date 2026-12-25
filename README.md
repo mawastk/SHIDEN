@@ -1,6 +1,6 @@
 ![Logo](https://github.com/mawastk/SHIDEN/blob/main/SHIDEN.png?raw=true)
 Please note: This text has been translated from Japanese. You can also read the original readme in its original language.<br>
-日本語版はこちらです：[https://github.com/mawastk/SHIDEN/main/README_jp.md](https://github.com/mawastk/SHIDEN/blob/a2b68522b6694fb31de752f4c4db251ad5f315cb/README_jp.md)
+日本語版はこちらです：[https://github.com/mawastk/SHIDEN/main/README_jp.md](https://github.com/mawastk/SHIDEN/blob/main/README_jp.md)
 
 # SHIDEN
 A mesh baker library created with GDScript

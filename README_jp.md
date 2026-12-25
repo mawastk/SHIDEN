@@ -1,28 +1,25 @@
 ![Logo](https://github.com/mawastk/SHIDEN/blob/main/SHIDEN.png?raw=true)
 
 # SHIDEN
-A mesh baker library created with GDScript
+GDScriptで作成されたSmash Hit用メッシュベイカー
 
 ![Screenshot](https://github.com/mawastk/SHIDEN/blob/main/SC1.png?raw=true)
 
-# How do I use it?
-I'm sorry, but this project isn't quite up to par yet. As a result, it doesn't have any general-purpose features, and many parts are designed to work in conjunction with Hyperspace.<br>
+# 使い方
+申し訳ございませんが、現時点ではかなり品質が低いため、使用するのは難しい状態です<br>
+Hyperspaceと連携して動作することを想定して開発されています<br>
 
-While it is not impossible to use, we do not recommend it.
+使用することは不可能ではありませんが、推奨はいたしません
 
-# Progress
-I've managed to generate a mesh that looks somewhat correct!<br>
-However, it's still missing ambient occlusion, tile rotation, and proper handling of fractional values—I'll work on those in the future.
+# 進捗
+メッシュファイルを扱い始めてから２～３年、ついに動作するメッシュを作成することに成功しました！
+しかし、アンビエントオクルージョン、タイルの回転、タイルの端数処理はまだ不完全なので、今後作成する予定です
 
-# What’s the connection to Hyperspace?
-In the current version of Hyperspace, the software is divided into three components: Editor, Exporter, and Tester. However, since the Exporter is prone to causing compatibility issues, we have decided to include the Mesh Baker within the Editor.<br>
+# Hyperspaceとの連携
+現在のHyperspaceではEditor、Exporter、Testerの３つに分かれて動作していますが、Exporterが互換性の問題を引き起こしやすいため、Editorにメッシュベイカーを組み込むことにしました<br>
 
-Since Mesh Baker is complex, I set a goal to complete it as SHIDEN before implementing it directly into Hyperspace.
+メッシュベイカーは複雑な仕組みを持つので、Hyperspaceに実装するより先にSHIDENとして完成させることを目標にしています
 
 ![Screenshot](https://github.com/mawastk/SHIDEN/blob/main/SC2.png?raw=true)
 
-↑ CP7 baked in SHIDEN
-
-# What does “SHIDEN” mean?
-“SHIDEN” is a Japanese word written as 紫電, which means “purple lightning.” By extension, it also refers to a sharp gleam, such as that in a piercing gaze or on a razor-sharp blade.
-It's pretty cool, isn't it?
+↑ SHIDENでベイクしたチェックポイント7

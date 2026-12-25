@@ -23,3 +23,9 @@ Hyperspaceと連携して動作することを想定して開発されていま�
 ![Screenshot](https://github.com/mawastk/SHIDEN/blob/main/SC2.png?raw=true)
 
 ↑ SHIDENでベイクしたチェックポイント7
+
+# どうしても使用したい場合
+ソースのshidenフォルダを使いたいプロジェクトにコピーしてください、その後はShidenクラスを使用可能になります。<br>
+Shidenをインスタンス化した後、_bake()関数を使用してください<br>
+_bake(セグメントxml : String, エクスポートのパス（仮）：String, テンプレートjson：String)<br>
+テンプレートjsonはHyperspaceで内部的に使用されている仕組みですが、不便なため消去する予定です

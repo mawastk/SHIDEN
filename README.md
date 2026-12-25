@@ -24,7 +24,3 @@ Since Mesh Baker is complex, I set a goal to complete it as SHIDEN before implem
 ![Screenshot](https://github.com/mawastk/SHIDEN/blob/main/SC2.png?raw=true)
 
 ↑ CP7 baked in SHIDEN
-
-# What does “SHIDEN” mean?
-“SHIDEN” is a Japanese word written as 紫電, which means “purple lightning.” By extension, it also refers to a sharp gleam, such as that in a piercing gaze or on a razor-sharp blade.
-It's pretty cool, isn't it?
